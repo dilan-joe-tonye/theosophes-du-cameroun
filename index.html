@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Théosophes du Cameroun</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:#faf7f0; color:#2c2c2c; line-height:1.7; }
+
+  /* HEADER avec image de bannière */
+  header {
+    position: relative;
+    min-height: 420px;
+    background: url('header.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 40px 20px;
+  }
+  header .logo {
+    font-size: 2.5rem;
+    letter-spacing: 4px;
+    color: #12203a;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(255,255,255,.8), 0 2px 4px rgba(0,0,0,.4);
+  }
+  header .slogan {
+    font-style: italic;
+    margin-top: 10px;
+    font-size: 1.05rem;
+    color: #fff;
+    background: rgba(18,32,58,.65);
+    padding: 6px 18px;
+    border-radius: 20px;
+  }
+  @media (max-width: 600px) {
+    header { min-height: 260px; }
+    header .logo { font-size: 1.6rem; }
+  }
+
+  /* NAV */
+  nav { background:#12203a; position:sticky; top:0; z-index:10; }
+  nav ul { display:flex; flex-wrap:wrap; justify-content:center; list-style:none; }
+  nav a { display:block; color:#e8e2d0; text-decoration:none; padding:14px 22px; font-size:.95rem; transition:background .3s; }
+  nav a:hover, nav a.active { background:#d9c67a; color:#12203a; }
+
+  /* HERO */
+  .hero { text-align:center; padding:70px 20px; }
+  .hero h1 { font-size:2.2rem; color:#1a2a4a; margin-bottom:15px; }
+  .hero p { max-width:650px; margin:0 auto; font-style:italic; color:#555; }
+  .btn { display:inline-block; margin-top:25px; padding:12px 30px; background:#1a2a4a; color:#fff; text-decoration:none; border-radius:30px; }
+  .btn:hover { background:#d9c67a; color:#12203a; }
+
+  /* CITATION */
+  .quote-section { background:#1a2a4a; color:#e8e2d0; text-align:center; padding:50px 20px; }
+  .quote-section blockquote { font-size:1.3rem; font-style:italic; max-width:700px; margin:0 auto; }
+  .quote-section cite { display:block; margin-top:15px; color:#d9c67a; font-style:normal; }
+
+  /* SECTIONS */
+  section { padding:60px 20px; max-width:1000px; margin:0 auto; }
+  section h2 { text-align:center; color:#1a2a4a; margin-bottom:30px; font-size:1.8rem; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:25px; }
+  .card { background:#fff; border:1px solid #e3ddcf; border-radius:10px; padding:30px; text-align:center; box-shadow:0 3px 10px rgba(0,0,0,.05); }
+  .card h3 { color:#1a2a4a; margin-bottom:10px; }
+  .card .icon { font-size:2.5rem; color:#d9c67a; }
+
+  ul.list { list-style:none; max-width:600px; margin:0 auto; }
+  ul.list li { padding:10px 0; border-bottom:1px solid #e3ddcf; }
+
+  /* FORM */
+  form { max-width:500px; margin:0 auto; display:flex; flex-direction:column; gap:15px; }
+  input, textarea { padding:12px; border:1px solid #ccc; border-radius:6px; font-family:inherit; }
+  button { padding:12px; background:#1a2a4a; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+  button:hover { background:#d9c67a; color:#12203a; }
+
+  footer { background:#12203a; color:#9aa5bd; text-align:center; padding:25px; margin-top:50px; font-size:.9rem; }
+
+  /* Bandeau maquette */
+  .bandeau-demo {
+    background:#b3001b; color:#fff; text-align:center;
+    padding:8px; font-size:.9rem; letter-spacing:1px;
+  }
+</style>
+</head>
+<body>
+
+<div class="bandeau-demo">⚠️ MAQUETTE EN PRÉVISUALISATION — Site officiel en cours de préparation</div>
+
+<header>
+  <div class="logo">✦ THÉOSOPHES DU CAMEROUN ✦</div>
+  <div class="slogan">« Il n'y a pas de religion plus haute que la Vérité »</div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#accueil" class="active">Accueil</a></li>
+    <li><a href="#apropos">À propos de nous</a></li>
+    <li><a href="#documentation">Documentation</a></li>
+    <li><a href="#etude">Étude & Événement Théosophie</a></li>
+    <li><a href="#bibliotheque">Bibliothèque</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero" id="accueil">
+  <h1>Bienvenue aux Théosophes du Cameroun</h1>
+  <p>Un espace de réflexion, d'étude et de fraternité dédié à la sagesse ancienne et à la recherche de la vérité, au service de l'humanité.</p>
+  <a href="#apropos" class="btn">Découvrir notre mission</a>
+</div>
+
+<div class="quote-section">
+  <blockquote>« La théosophie est la lumière qui éclaire toutes les religions, la vérité qui se cache derrière chaque tradition. »</blockquote>
+  <cite>— Citation de présentation</cite>
+</div>
+
+<section id="apropos">
+  <h2>À propos de nous</h2>
+  <p style="max-width:700px;margin:0 auto;text-align:center;">
+    Les Théosophes du Cameroun sont un groupe d'étude et de réflexion réunissant des femmes et des hommes
+    passionnés par la philosophie ancienne, la spiritualité comparée et le développement intérieur.
+    Nous organisons des réunions, des conférences et des ateliers ouverts à tous, sans distinction.
+  </p>
+</section>
+
+<section id="documentation" style="background:#f2ede1;">
+  <h2>Documentation</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">📜</div><h3>Textes fondateurs</h3><p>Écrits et principes de la tradition théosophique.</p></div>
+    <div class="card"><div class="icon">🗣️</div><h3>Conférences</h3><p>Comptes rendus et notes de nos rencontres publiques.</p></div>
+    <div class="card"><div class="icon">🔎</div><h3>Articles</h3><p>Réflexions rédigées par les membres du groupe.</p></div>
+  </div>
+</section>
+
+<section id="etude">
+  <h2>Étude & Événements Théosophie</h2>
+  <ul class="list">
+    <li>📅 Réunion d'étude hebdomadaire — chaque samedi à 15h, Yaoundé</li>
+    <li>📖 Cercle de lecture — premier dimanche du mois</li>
+    <li>🎙️ Conférence publique — thématique annoncée chaque trimestre</li>
+    <li>🧘 Journée de méditation et de fraternité — événements saisonniers</li>
+  </ul>
+</section>
+
+<section id="bibliotheque" style="background:#f2ede1;">
+  <h2>Bibliothèque</h2>
+  <p style="text-align:center;max-width:650px;margin:0 auto;">
+    Notre bibliothèque met à votre disposition des ouvrages de philosophie, de spiritualité comparée
+    et de littérature théosophique. Consultation sur place et prêt entre membres.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form onsubmit="event.preventDefault(); alert('Merci ! Votre message a été envoyé.');">
+    <input type="text" placeholder="Votre nom" required>
+    <input type="email" placeholder="Votre email" required>
+    <textarea rows="5" placeholder="Votre message" required></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Théosophes du Cameroun — Tous droits réservés ✦ Yaoundé, Cameroun
+</footer>
+
+<script>
+document.querySelectorAll('nav a').forEach(a=>{
+  a.addEventListener('click',()=>{
+    document.querySelectorAll('nav a').forEach(x=>x.classList.remove('active'));
+    a.classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
